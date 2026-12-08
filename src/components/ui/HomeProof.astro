@@ -27,6 +27,8 @@
 // AggregateRating schema is NOT emitted here: schema.ts already embeds it in
 // the homepage LocalBusiness block when both GBP fields are present.
 import { brand } from "~/lib/brand";
+import BrandStoryWhy from "~/components/ui/BrandStoryWhy.astro";
+import { hasWhy } from "~/lib/brandStory";
 import { Star, Phone } from "@lucide/astro";
 
 const TOP_RATED_MIN_RATING = 4.5;
@@ -92,7 +94,7 @@ const lead = topRated
     ? `${city} homeowners rate ${name} ${rating} out of 5 stars${showCount ? ` across ${count} Google reviews` : " on Google"}.`
     : `Here is what ${name} brings to every ${trade} job in ${city}.`;
 
-const show = Boolean(city && name) && (hasRating || reviews.length > 0);
+const show = Boolean(city && name) && (hasRating || reviews.length > 0 || hasWhy);
 const short = str(brand.shortName);
 // the full name if short enough, else the short name, else "us"; the inline
 // script under the headline shrinks it until it sits on two lines at most
@@ -142,6 +144,8 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
           </div>
         )}
       </div>
+
+      <BrandStoryWhy />
 
       {reviews.length > 0 && (
         <div class="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto mt-10">
