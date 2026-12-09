@@ -1,0 +1,38 @@
+---
+// The approved selling points + guarantees (Santino 2026-12-07), inside the
+// homepage "Why {City} homeowners choose {Brand}" section (HomeProof). Each
+// proof link is the one on file. Guarantees show ONLY in their approved
+// wording, with their terms. Renders nothing when the store is empty.
+import { sellingPoints, guarantees } from "~/lib/brandStory";
+import { Check, ShieldCheck } from "@lucide/astro";
+const link = "underline decoration-dotted underline-offset-4 hover:opacity-80";
+// colors follow the section's own text color (dark or light themed sites alike)
+const card = "border-color: color-mix(in srgb, currentColor 15%, transparent); background: color-mix(in srgb, currentColor 4%, transparent);";
+---
+{(sellingPoints.length > 0 || guarantees.length > 0) && (
+  <div data-rankai="brand-story" class="not-prose max-w-4xl mx-auto mt-10 text-left">
+    {sellingPoints.length > 0 && (
+      <ul class="grid gap-4 sm:grid-cols-2 list-none m-0 p-0">
+        {sellingPoints.map((p) => (
+          <li class="m-0 flex gap-3 items-start p-4 rounded-lg border" style={card}>
+            <Check size={20} class="shrink-0 mt-0.5 text-amber-400" aria-hidden="true" />
+            <span>{p.url ? <a href={p.url} target="_blank" rel="noopener" class={link}>{p.text}</a> : p.text}</span>
+          </li>
+        ))}
+      </ul>
+    )}
+    {guarantees.length > 0 && (
+      <div class="mt-6 grid gap-4">
+        {guarantees.map((g) => (
+          <div class="flex gap-3 items-start p-5 rounded-lg border border-amber-400/50" style={card.split(";")[1] + ";"}>
+            <ShieldCheck size={22} class="shrink-0 mt-0.5 text-amber-400" aria-hidden="true" />
+            <div>
+              <p class="m-0 font-bold">{g.text}</p>
+              {g.terms && <p class="m-0 mt-1 text-sm opacity-75">{g.terms}</p>}
+            </div>
+          </div>
+        ))}
+      </div>
+    )}
+  </div>
+)}
