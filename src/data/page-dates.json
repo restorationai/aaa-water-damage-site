@@ -4,7 +4,7 @@
   "published": "2026-07-09"
  },
  "/about/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-15",
   "published": "2026-07-09"
  },
  "/accessibility/": {
@@ -248,12 +248,24 @@
   "published": "2026-07-23"
  },
  "/contact/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-15",
   "published": "2026-07-09"
  },
  "/emergency/": {
   "modified": "2026-11-26",
   "published": "2026-07-09"
+ },
+ "/locations/honolulu-hi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/locations/kaaawa-hi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/locations/pearl-city-hi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/privacy/": {
   "modified": "2026-11-29",
@@ -264,7 +276,7 @@
   "published": "2026-07-23"
  },
  "/service-areas/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-15",
   "published": "2026-07-09"
  },
  "/service-areas/aiea-hi/": {
@@ -1568,7 +1580,7 @@
   "published": "2026-09-20"
  },
  "/services/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-15",
   "published": "2026-07-09"
  },
  "/services/burst-pipe-repair/": {
