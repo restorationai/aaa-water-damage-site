@@ -105,6 +105,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
 // Awards moved OUT of this section (Santino 11-01): they have their own
 // section right after it (HomeAwards.astro), never between the rating
 // line and the review cards.
+import ReadMore from "~/components/ui/ReadMore.astro";
 ---
 
 {show && (
@@ -112,7 +113,9 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
     <div class="container-wide">
       <div class="max-w-4xl mx-auto text-center">
         <div class="eyebrow">Proof, not promises</div>
-        <h2 id="home-proof-heading" class="text-base min-[360px]:text-xl sm:text-3xl md:text-4xl text-balance font-black uppercase tracking-tighter text-white mb-4">
+        {/* Phones (Santino 12-14, Phase 4): ~28% larger and allowed to wrap
+            (the two-line fit below runs from 640px up only). */}
+        <h2 id="home-proof-heading" class="text-[1.28rem] min-[360px]:text-[1.6rem] max-sm:leading-[1.15] sm:text-3xl md:text-4xl text-balance font-black uppercase tracking-tighter text-white mb-4">
           Why {city} homeowners choose {headName}
         </h2>
         <script is:inline>
@@ -121,6 +124,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
             if (!h) return;
             const fit = () => {
               h.style.fontSize = ""; h.style.lineHeight = "";
+              if (innerWidth < 640) return;   // phones: full size, wraps freely
               let fs = parseFloat(getComputedStyle(h).fontSize);
               h.style.lineHeight = "1.15";
               for (let i = 0; i < 24 && fs > 14 && h.getBoundingClientRect().height > fs * 1.15 * 2.3; i++) {
@@ -145,6 +149,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
         )}
       </div>
 
+      <ReadMore>
       <BrandStoryWhy />
 
       {reviews.length > 0 && (
@@ -162,6 +167,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
           ))}
         </div>
       )}
+      </ReadMore>
 
       <div class="text-center mt-12">
         <a href={`tel:${brand.phoneRaw}`}
