@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "924b38e86735243da73ca9b2711ba69e309f4781e2831b4c52508021c52129c3",
+  "subject": "AAA service van with crew unloading hose",
+  "box": [
+    0.1784,
+    0.3464,
+    0.9368,
+    0.7988
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    505,
+    122,
+    1376,
+    767
+  ],
+  "keep_top": 0.8
+}
