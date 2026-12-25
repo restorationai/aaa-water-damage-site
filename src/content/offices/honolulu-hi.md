@@ -1,7 +1,7 @@
 ---
 archetype: "office"
 title: "Honolulu, HI Office | AAA Water Damage Restoration & Carpet Care"
-h1: "AAA Carpet Care & Flood Service Hawaii Honolulu - 24/7 Water Damage Restoration"
+h1: "AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Honolulu"
 meta_description: "AAA Water Damage Restoration & Carpet Care in Honolulu, HI: 311 Wai Nani Way. Call (808) 207-3155, open 24/7 for water and mold damage."
 primary_keyword: "water damage restoration honolulu hi"
 secondary_keywords: ["restoration company honolulu hi", "aaa water damage restoration & carpet care honolulu"]
@@ -11,7 +11,7 @@ manual_override: false
 office_id: "af9f1784-7251-4941-81c0-c71998828607"
 office_slug: "honolulu-hi"
 label: "Waikiki"
-display_name: "AAA Carpet Care & Flood Service Hawaii Honolulu - 24/7 Water Damage Restoration"
+display_name: "AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Honolulu"
 street: "311 Wai Nani Way"
 city: "Honolulu"
 state: "HI"
@@ -32,9 +32,9 @@ served_area_slugs: ["honolulu-hi"]
 internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Honolulu, HI Office"}]
 faq: []
-generated_at: "2026-12-15T16:27:28.151495+00:00"
+generated_at: "2026-12-25T15:17:43.476931+00:00"
 ---
-This is the Honolulu, HI office of AAA Water Damage Restoration & Carpet Care, doing business here as AAA Carpet Care & Flood Service Hawaii Honolulu - 24/7 Water Damage Restoration. You can find us at 311 Wai Nani Way, Honolulu, HI 96815, and the office's direct line is [(808) 207-3155](tel:+18082073155).
+This is the Honolulu, HI office of AAA Water Damage Restoration & Carpet Care, doing business here as AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Honolulu. You can find us at 311 Wai Nani Way, Honolulu, HI 96815, and the office's direct line is [(808) 207-3155](tel:+18082073155).
 
 The Honolulu line is answered 24 hours a day, 7 days a week, so a call about water or mold damage reaches our team at any hour.
 

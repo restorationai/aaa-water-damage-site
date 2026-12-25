@@ -1,7 +1,7 @@
 ---
 archetype: "office"
 title: "Pearl City, HI Office | AAA Water Damage Restoration & Carpet Care"
-h1: "AAA Carpet Care & Flood Service Hawaii Waipahu - 24/7 Water Damage Restoration"
+h1: "AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Waipahu"
 meta_description: "AAA Water Damage Restoration & Carpet Care in Pearl City, HI: 1243 Waihona St. Call (808) 289-7514, open 24/7 for water and mold damage."
 primary_keyword: "water damage restoration pearl city hi"
 secondary_keywords: ["restoration company pearl city hi", "aaa water damage restoration & carpet care pearl city"]
@@ -11,7 +11,7 @@ manual_override: false
 office_id: "584ae5aa-5a95-4fd4-aa76-d5bd68ced36a"
 office_slug: "pearl-city-hi"
 label: "Waikele, Waipahu"
-display_name: "AAA Carpet Care & Flood Service Hawaii Waipahu - 24/7 Water Damage Restoration"
+display_name: "AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Waipahu"
 street: "1243 Waihona St"
 city: "Pearl City"
 state: "HI"
@@ -32,9 +32,9 @@ served_area_slugs: ["pearl-city-hi"]
 internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Pearl City, HI Office"}]
 faq: []
-generated_at: "2026-12-15T20:15:41.381171+00:00"
+generated_at: "2026-12-25T15:17:43.287400+00:00"
 ---
-This is the Pearl City, HI office of AAA Water Damage Restoration & Carpet Care, doing business here as AAA Carpet Care & Flood Service Hawaii Waipahu - 24/7 Water Damage Restoration. You can find us at 1243 Waihona St, Pearl City, HI 96782, and the office's direct line is [(808) 289-7514](tel:+18082897514).
+This is the Pearl City, HI office of AAA Water Damage Restoration & Carpet Care, doing business here as AAA Carpet Care & Flood Service Hawaii Water Damage Restoration of Waipahu. You can find us at 1243 Waihona St, Pearl City, HI 96782, and the office's direct line is [(808) 289-7514](tel:+18082897514).
 
 The Pearl City line is answered 24 hours a day, 7 days a week, so a call about water or mold damage reaches our team at any hour.
 
